@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="createimmersivetacz"
+version="1.0.0"
+displayName="Create Immersive TACZ"
+authors="YourNameHere"
+description='''
+A mod adding Create compatibility for Timeless and Classics Zero.
+'''
+
+[[dependencies.createimmersivetacz]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.createimmersivetacz]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.createimmersivetacz]]
+modId="create"
+mandatory=true
+versionRange="[6.0.10,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.createimmersivetacz]]
+modId="tacz"
+versionRange="[1.1.7,)"
+mandatory=true
+ordering="AFTER"
+side="BOTH"

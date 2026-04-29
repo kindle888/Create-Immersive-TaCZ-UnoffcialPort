@@ -1,0 +1,17 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "IIII",
+    "    ",
+    "IIII"
+  ],
+  "result": {
+    "id": "createimmersivetacz:gunbarrel"
+  }
+}
